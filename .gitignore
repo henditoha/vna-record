@@ -1,5 +1,6 @@
 # Video recordings
 video/
+image/
 
 # Python
 __pycache__/
